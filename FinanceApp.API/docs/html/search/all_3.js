@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['features_0',['Implemented Features',['../index.html#autotoc_md8',1,'']]],
+  ['financeapp_1',['FinanceApp',['../namespace_finance_app.html',1,'FinanceApp'],['../index.html',1,'FinanceApp']]],
+  ['financeapp_3a_3aapi_2',['API',['../namespace_finance_app_1_1_a_p_i.html',1,'FinanceApp']]],
+  ['financeapp_3a_3aapi_3a_3aapi_3',['API',['../namespace_finance_app_1_1_a_p_i_1_1_a_p_i.html',1,'FinanceApp::API']]],
+  ['financeapp_3a_3aapi_3a_3aapi_3a_3acontrollers_4',['Controllers',['../namespace_finance_app_1_1_a_p_i_1_1_a_p_i_1_1_controllers.html',1,'FinanceApp::API::API']]],
+  ['financeapp_3a_3aapi_3a_3aapi_3a_3adtos_5',['DTOs',['../namespace_finance_app_1_1_a_p_i_1_1_a_p_i_1_1_d_t_os.html',1,'FinanceApp::API::API']]],
+  ['financeapp_3a_3aapi_3a_3aapi_3a_3amapping_6',['Mapping',['../namespace_finance_app_1_1_a_p_i_1_1_a_p_i_1_1_mapping.html',1,'FinanceApp::API::API']]],
+  ['financeapp_3a_3aapi_3a_3aapplication_7',['Application',['../namespace_finance_app_1_1_a_p_i_1_1_application.html',1,'FinanceApp::API']]],
+  ['financeapp_3a_3aapi_3a_3aapplication_3a_3aservices_8',['Services',['../namespace_finance_app_1_1_a_p_i_1_1_application_1_1_services.html',1,'FinanceApp::API::Application']]],
+  ['financeapp_3a_3aapi_3a_3adomain_9',['Domain',['../namespace_finance_app_1_1_a_p_i_1_1_domain.html',1,'FinanceApp::API']]],
+  ['financeapp_3a_3aapi_3a_3adomain_3a_3aentities_10',['Entities',['../namespace_finance_app_1_1_a_p_i_1_1_domain_1_1_entities.html',1,'FinanceApp::API::Domain']]],
+  ['financeapp_3a_3aapi_3a_3adomain_3a_3arepositories_11',['Repositories',['../namespace_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories.html',1,'FinanceApp::API::Domain']]],
+  ['financeapp_3a_3aapi_3a_3ainfrastruture_12',['Infrastruture',['../namespace_finance_app_1_1_a_p_i_1_1_infrastruture.html',1,'FinanceApp::API']]],
+  ['financeapp_3a_3aapi_3a_3ainfrastruture_3a_3adata_13',['Data',['../namespace_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_data.html',1,'FinanceApp::API::Infrastruture']]],
+  ['financeapp_3a_3aapi_3a_3ainfrastruture_3a_3adata_3a_3aconfigurations_14',['Configurations',['../namespace_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_data_1_1_configurations.html',1,'FinanceApp::API::Infrastruture::Data']]],
+  ['financeapp_3a_3aapi_3a_3ainfrastruture_3a_3arepositories_15',['Repositories',['../namespace_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories.html',1,'FinanceApp::API::Infrastruture']]],
+  ['financial_20movements_16',['Financial Movements',['../index.html#autotoc_md10',1,'']]],
+  ['financialmovementdto_17',['FinancialMovementDTO',['../class_finance_app_1_1_a_p_i_1_1_a_p_i_1_1_d_t_os_1_1_financial_movement_d_t_o.html',1,'FinanceApp::API::API::DTOs']]],
+  ['financialmovementrepository_18',['FinancialMovementRepository',['../class_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories_1_1_financial_movement_repository.html',1,'FinanceApp::API::Domain::Repositories']]],
+  ['financialmovements_19',['FinancialMovements',['../class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements.html',1,'FinanceApp::API::Domain::Entities']]],
+  ['financialmovementsconfiguration_20',['FinancialMovementsConfiguration',['../class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_data_1_1_configurations_1_1_financial_movements_configuration.html',1,'FinanceApp::API::Infrastruture::Data::Configurations']]],
+  ['financialmovementscontroller_21',['FinancialMovementsController',['../class_finance_app_1_1_a_p_i_1_1_a_p_i_1_1_controllers_1_1_financial_movements_controller.html',1,'FinanceApp::API::API::Controllers']]],
+  ['financialmovementsservice_22',['FinancialMovementsService',['../class_finance_app_1_1_a_p_i_1_1_application_1_1_services_1_1_financial_movements_service.html',1,'FinanceApp::API::Application::Services']]],
+  ['flow_23',['Data Flow',['../index.html#autotoc_md12',1,'']]],
+  ['frontend_20status_24',['Testing &amp;amp; Frontend Status',['../index.html#autotoc_md14',1,'']]]
+];
