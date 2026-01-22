@@ -4,12 +4,39 @@ using FinanceApp.API.Infrastruture.Data;
 using Microsoft.EntityFrameworkCore;
 using FinanceApp.API.Domain.Repositories;
 
+static void LoadEnv(string filePath)
+{
+    if (File.Exists(filePath))
+    {
+        foreach (var line in File.ReadAllLines(filePath))
+        {
+            if (!string.IsNullOrWhiteSpace(line) && !line.StartsWith("#"))
+            {
+                var parts = line.Split('=', 2);
+                if (parts.Length == 2)
+                {
+                    Environment.SetEnvironmentVariable(parts[0].Trim(), parts[1].Trim());
+                }
+            }
+        }
+    }
+}
+
 var builder = WebApplication.CreateBuilder(args);
+
+if (builder.Environment.IsDevelopment())
+{
+    LoadEnv(".env");
+}
+
+var connectionString = $"Server={Environment.GetEnvironmentVariable("DB_SERVER")};" +
+                       $"Database={Environment.GetEnvironmentVariable("DB_NAME")};" +
+                       $"User Id={Environment.GetEnvironmentVariable("DB_USER")};" +
+                       $"Password={Environment.GetEnvironmentVariable("DB_PASSWORD")};";
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseMySql(
-        builder.Configuration.GetConnectionString("DefaultConnection"),
-        new MySqlServerVersion(new Version(8, 0, 33))
+        connectionString, ServerVersion.AutoDetect(connectionString)
     ));
 
 builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
