@@ -1,0 +1,60 @@
+\doxysection{Finance\+App.\+API.\+Repositories.\+Financial\+Movement\+Repository Class Reference}
+\hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository}{}\label{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository}\index{FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}}
+Inheritance diagram for Finance\+App.\+API.\+Repositories.\+Financial\+Movement\+Repository:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_ad14d07d66f7d21839cda1e0cf3b4421d}\label{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_ad14d07d66f7d21839cda1e0cf3b4421d} 
+{\bfseries Financial\+Movement\+Repository} (\doxymbox{\hyperlink{class_infrastructure_1_1_data_1_1_app_db_context}{App\+Db\+Context}} context)
+\item 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}} $>$ $>$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_a8ae6205ee4b5c3986b3e4eaabc1ce748}{Get\+All\+Financial\+Movements\+Async}} ()
+\item 
+async Task$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}}?$>$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_afe7c38890834e667dcddf150efbaf9c8}{Get\+All\+Financial\+Movements\+By\+Async}} (int company\+Nif)
+\item 
+async Task \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_aad13d027b24d8097cb94bb9a4b5ee414}{Add\+Financial\+Movement\+Async}} (\doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}} financial\+Movement)
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_aad13d027b24d8097cb94bb9a4b5ee414}\index{FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}!AddFinancialMovementAsync@{AddFinancialMovementAsync}}
+\index{AddFinancialMovementAsync@{AddFinancialMovementAsync}!FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}}
+\doxysubsubsection{\texorpdfstring{AddFinancialMovementAsync()}{AddFinancialMovementAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_aad13d027b24d8097cb94bb9a4b5ee414} 
+async Task Finance\+App.\+API.\+Repositories.\+Financial\+Movement\+Repository.\+Add\+Financial\+Movement\+Async (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}}}]{financial\+Movement}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_repositories_1_1_i_financial_movement_repository}{Finance\+App.\+API.\+Repositories.\+IFinancial\+Movement\+Repository}}.
+
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_a8ae6205ee4b5c3986b3e4eaabc1ce748}\index{FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}!GetAllFinancialMovementsAsync@{GetAllFinancialMovementsAsync}}
+\index{GetAllFinancialMovementsAsync@{GetAllFinancialMovementsAsync}!FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}}
+\doxysubsubsection{\texorpdfstring{GetAllFinancialMovementsAsync()}{GetAllFinancialMovementsAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_a8ae6205ee4b5c3986b3e4eaabc1ce748} 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}} $>$ $>$ Finance\+App.\+API.\+Repositories.\+Financial\+Movement\+Repository.\+Get\+All\+Financial\+Movements\+Async (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_repositories_1_1_i_financial_movement_repository}{Finance\+App.\+API.\+Repositories.\+IFinancial\+Movement\+Repository}}.
+
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_afe7c38890834e667dcddf150efbaf9c8}\index{FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}!GetAllFinancialMovementsByAsync@{GetAllFinancialMovementsByAsync}}
+\index{GetAllFinancialMovementsByAsync@{GetAllFinancialMovementsByAsync}!FinanceApp.API.Repositories.FinancialMovementRepository@{FinanceApp.API.Repositories.FinancialMovementRepository}}
+\doxysubsubsection{\texorpdfstring{GetAllFinancialMovementsByAsync()}{GetAllFinancialMovementsByAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_repositories_1_1_financial_movement_repository_afe7c38890834e667dcddf150efbaf9c8} 
+async Task$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_financial_movements}{Financial\+Movements}}?$>$ Finance\+App.\+API.\+Repositories.\+Financial\+Movement\+Repository.\+Get\+All\+Financial\+Movements\+By\+Async (\begin{DoxyParamCaption}\item[{int}]{company\+Nif}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_repositories_1_1_i_financial_movement_repository}{Finance\+App.\+API.\+Repositories.\+IFinancial\+Movement\+Repository}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+pedro/\+\+Documents/\+\+Software/\+finance-\/app/\+\+Finance\+App/\+\+Finance\+App.\+API/\+\+Repositories/\+Financial\+Movement\+Repository.\+cs\end{DoxyCompactItemize}

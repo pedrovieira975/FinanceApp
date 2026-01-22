@@ -1,0 +1,134 @@
+\chapter{Finance\+App }
+\hypertarget{index}{}\label{index}\index{FinanceApp@{FinanceApp}}
+\label{index_md__c_1_2_users_2pedro_2_documents_2_software_2finance-app_2_finance_app_2_r_e_a_d_m_e}%
+\Hypertarget{index_md__c_1_2_users_2pedro_2_documents_2_software_2finance-app_2_finance_app_2_r_e_a_d_m_e}%
+
+
+This project is a small financial management platform developed as a {\bfseries{technical mini-\/project}} with the main goal of demonstrating {\bfseries{clean architecture, good coding practices, and backend design}}, rather than feature quantity.
+
+It was planned and developed under a {\bfseries{short time constraint (5 days)}}.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md2}{}\doxysection{\texorpdfstring{Project Goal}{Project Goal}}\label{index_autotoc_md2}
+The objective of this project is to showcase:\+
+\begin{DoxyItemize}
+\item Clean and layered architecture
+\item Proper separation of concerns
+\item Backend-\/focused development
+\item Readable, maintainable, and scalable code
+\end{DoxyItemize}
+
+This project is intended to serve as a {\bfseries{practical demonstration}} for junior backend positions, especially in business-\/oriented environments.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md4}{}\doxysection{\texorpdfstring{Architecture Overview}{Architecture Overview}}\label{index_autotoc_md4}
+The solution follows a {\bfseries{simplified Clean Architecture}} approach:\+
+
+
+\begin{DoxyItemize}
+\item {\bfseries{Domain}}
+\begin{DoxyItemize}
+\item Core business entities
+\item Business rules and domain logic
+\end{DoxyItemize}
+\item {\bfseries{Application}}
+\begin{DoxyItemize}
+\item Services containing business logic
+\item Interfaces (contracts) for repositories
+\end{DoxyItemize}
+\item {\bfseries{Infrastructure}}
+\begin{DoxyItemize}
+\item Data access layer
+\item EF Core Db\+Context and repository implementations
+\end{DoxyItemize}
+\item {\bfseries{API}}
+\begin{DoxyItemize}
+\item REST controllers
+\item DTOs for data transfer
+\item Application configuration
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+This structure helps keep the business logic independent from frameworks and infrastructure concerns.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md6}{}\doxysection{\texorpdfstring{Technologies Used}{Technologies Used}}\label{index_autotoc_md6}
+
+\begin{DoxyItemize}
+\item {\bfseries{Backend:\+}} ASP.\+NET Core Web API, C\#
+\item {\bfseries{ORM:\+}} Entity Framework Core
+\item {\bfseries{Database:\+}} My\+SQL Server
+\item {\bfseries{Frontend (planned):\+}} React.\+js
+\item {\bfseries{Other tools \& concepts:\+}}
+\begin{DoxyItemize}
+\item async/\+await
+\item DTOs
+\item Dependency Injection
+\item LINQ
+\item Git \& Git\+Hub
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md8}{}\doxysection{\texorpdfstring{Implemented Features}{Implemented Features}}\label{index_autotoc_md8}
+\hypertarget{index_autotoc_md9}{}\doxysubsection{\texorpdfstring{Companies}{Companies}}\label{index_autotoc_md9}
+
+\begin{DoxyItemize}
+\item Retrieve all companies
+\item Retrieve company by NIF
+\item Add a new company
+\end{DoxyItemize}\hypertarget{index_autotoc_md10}{}\doxysubsection{\texorpdfstring{Financial Movements}{Financial Movements}}\label{index_autotoc_md10}
+
+\begin{DoxyItemize}
+\item Retrieve all financial movements
+\item Retrieve financial movements by company NIF
+\item Add a new financial movement
+\end{DoxyItemize}
+
+All endpoints are implemented using {\bfseries{asynchronous operations}}.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md12}{}\doxysection{\texorpdfstring{Data Flow}{Data Flow}}\label{index_autotoc_md12}
+
+\begin{DoxyEnumerate}
+\item HTTP request reaches the API Controller ~\newline
+
+\item Controller delegates logic to the Application Service ~\newline
+
+\item Service calls the Repository interface ~\newline
+
+\item Repository interacts with the database via Db\+Context ~\newline
+
+\item Data is returned back through the layers to the client ~\newline
+
+\end{DoxyEnumerate}
+
+This flow ensures clear responsibility boundaries between layers.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md14}{}\doxysection{\texorpdfstring{Testing \& Frontend Status}{Testing \& Frontend Status}}\label{index_autotoc_md14}
+Due to the limited time scope of this mini-\/project, the main focus was placed on {\bfseries{backend architecture and code quality}}.
+
+
+\begin{DoxyItemize}
+\item Automated tests:\+ planned but not yet implemented
+\item Frontend (React dashboard):\+ planned
+\item Additional features (filters, reports):\+ planned
+\end{DoxyItemize}
+
+The current version provides a solid backend foundation that can be easily extended with tests and a frontend layer.
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md16}{}\doxysection{\texorpdfstring{Notes}{Notes}}\label{index_autotoc_md16}
+This project does not aim to be a complete financial system, but rather a {\bfseries{clean and realistic backend foundation}} that reflects how enterprise applications are typically structured.
+
+Decisions were made prioritizing:\+
+\begin{DoxyItemize}
+\item Code clarity over complexity
+\item Architecture over feature quantity
+\item Maintainability over quick solutions
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md18}{}\doxysection{\texorpdfstring{Author}{Author}}\label{index_autotoc_md18}
+Developed as a personal learning and demonstration project, with a focus on professional backend development practices. 

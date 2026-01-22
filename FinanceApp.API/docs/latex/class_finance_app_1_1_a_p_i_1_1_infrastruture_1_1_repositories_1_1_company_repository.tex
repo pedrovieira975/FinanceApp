@@ -1,0 +1,72 @@
+\doxysection{Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository Class Reference}
+\hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository}{}\label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository}\index{FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}}
+Inheritance diagram for Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_aac6f02ef69d4fffeb45f43ad73eaf340}\label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_aac6f02ef69d4fffeb45f43ad73eaf340} 
+{\bfseries Company\+Repository} (\doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_data_1_1_app_db_context}{App\+Db\+Context}} context)
+\item 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}} $>$ $>$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a4317d93b8c13bd64a5a728b432ab6b09}{Get\+All\+Companies\+Async}} ()
+\item 
+async Task$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}}?$>$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a459252ae61e9124ad6744ba97fd0a4ba}{Get\+Company\+By\+Nif\+Async}} (int nif)
+\item 
+async Task$<$ bool $>$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_ab0c4f79a552331456f49e58a76841e96}{Company\+Exists\+Async}} (int nif)
+\item 
+async Task \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_af9dc1172abcb6c3457e3a813b15349e4}{Add\+Company\+Async}} (\doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}} company)
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_af9dc1172abcb6c3457e3a813b15349e4}\index{FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}!AddCompanyAsync@{AddCompanyAsync}}
+\index{AddCompanyAsync@{AddCompanyAsync}!FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}}
+\doxysubsubsection{\texorpdfstring{AddCompanyAsync()}{AddCompanyAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_af9dc1172abcb6c3457e3a813b15349e4} 
+async Task Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository.\+Add\+Company\+Async (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}}}]{company}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories_1_1_i_company_repository}{Finance\+App.\+API.\+Domain.\+Repositories.\+ICompany\+Repository}}.
+
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_ab0c4f79a552331456f49e58a76841e96}\index{FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}!CompanyExistsAsync@{CompanyExistsAsync}}
+\index{CompanyExistsAsync@{CompanyExistsAsync}!FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}}
+\doxysubsubsection{\texorpdfstring{CompanyExistsAsync()}{CompanyExistsAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_ab0c4f79a552331456f49e58a76841e96} 
+async Task$<$ bool $>$ Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository.\+Company\+Exists\+Async (\begin{DoxyParamCaption}\item[{int}]{nif}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories_1_1_i_company_repository}{Finance\+App.\+API.\+Domain.\+Repositories.\+ICompany\+Repository}}.
+
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a4317d93b8c13bd64a5a728b432ab6b09}\index{FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}!GetAllCompaniesAsync@{GetAllCompaniesAsync}}
+\index{GetAllCompaniesAsync@{GetAllCompaniesAsync}!FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}}
+\doxysubsubsection{\texorpdfstring{GetAllCompaniesAsync()}{GetAllCompaniesAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a4317d93b8c13bd64a5a728b432ab6b09} 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}} $>$ $>$ Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository.\+Get\+All\+Companies\+Async (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories_1_1_i_company_repository}{Finance\+App.\+API.\+Domain.\+Repositories.\+ICompany\+Repository}}.
+
+\Hypertarget{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a459252ae61e9124ad6744ba97fd0a4ba}\index{FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}!GetCompanyByNifAsync@{GetCompanyByNifAsync}}
+\index{GetCompanyByNifAsync@{GetCompanyByNifAsync}!FinanceApp.API.Infrastruture.Repositories.CompanyRepository@{FinanceApp.API.Infrastruture.Repositories.CompanyRepository}}
+\doxysubsubsection{\texorpdfstring{GetCompanyByNifAsync()}{GetCompanyByNifAsync()}}
+{\footnotesize\ttfamily \label{class_finance_app_1_1_a_p_i_1_1_infrastruture_1_1_repositories_1_1_company_repository_a459252ae61e9124ad6744ba97fd0a4ba} 
+async Task$<$ \doxymbox{\hyperlink{class_finance_app_1_1_a_p_i_1_1_domain_1_1_entities_1_1_companies}{Companies}}?$>$ Finance\+App.\+API.\+Infrastruture.\+Repositories.\+Company\+Repository.\+Get\+Company\+By\+Nif\+Async (\begin{DoxyParamCaption}\item[{int}]{nif}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implements \doxymbox{\hyperlink{interface_finance_app_1_1_a_p_i_1_1_domain_1_1_repositories_1_1_i_company_repository}{Finance\+App.\+API.\+Domain.\+Repositories.\+ICompany\+Repository}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+pedro/\+\+Documents/\+\+Software/\+finance-\/app/\+\+Finance\+App/\+\+Finance\+App.\+API/\+\+Infrastructure/\+\+Repositories/\+Company\+Repository.\+cs\end{DoxyCompactItemize}
